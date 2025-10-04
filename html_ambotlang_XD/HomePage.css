@@ -1,0 +1,26 @@
+.first {
+    width: 500px;
+    margin: auto;   
+    background-color: #5185e0
+    
+}
+.second{
+    width: 500px;
+    margin: auto;
+    background-color: #3aac3c
+    
+}
+.third{
+    width: 500px;
+    margin: auto;
+    background-color: #FFF4A3
+    
+}
+
+.header{
+
+    background-color: lightblue;
+    color: black;
+    padding: 30px;
+    text-align: top;
+}
